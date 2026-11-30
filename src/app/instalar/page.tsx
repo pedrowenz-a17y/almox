@@ -35,26 +35,26 @@ export default function Installation() {
         <article className={styles.card} id="android">
           <Smartphone size={27} aria-hidden="true" />
           <h2>No Android</h2>
-          <p className={styles.fileInfo}>APK · versão 1.0.1 · 2,7 MB<br />Android 8 ou superior</p>
-          <a className={styles.download} href="https://github.com/pedrowenz-a17y/almox/raw/refs/tags/android-apk-v1.0.1/android-distribution/Almox-ERP-Android-1.0.1.apk" download="Almox-ERP-Android-1.0.1.apk">
+          <p className={styles.fileInfo}>APK · versão 1.0.2 · 2,6 MB<br />Android 8 ou superior</p>
+          <a className={styles.download} href="https://github.com/pedrowenz-a17y/almox/raw/refs/tags/android-apk-v1.0.2/android-distribution/Almox-ERP-Android-1.0.2.apk" download="Almox-ERP-Android-1.0.2.apk">
             <Download size={19} aria-hidden="true" /> Baixar para Android
           </a>
           <ol>
             <li>Toque em <strong>Baixar para Android</strong> e aguarde terminar.</li>
-            <li>Abra o arquivo <strong>Almox-ERP-Android-1.0.1.apk</strong> na pasta Downloads. O Android apresenta a confirmação de instalação.</li>
+            <li>Abra o arquivo <strong>Almox-ERP-Android-1.0.2.apk</strong> na pasta Downloads. O Android apresenta a confirmação de instalação.</li>
             <li>Abra o <strong>Almox ERP</strong> e use o endereço exibido abaixo no campo <strong>Endereço do ERP</strong>. Toque em <strong>Conectar à minha unidade</strong>.</li>
           </ol>
         </article>
         <article className={styles.card} id="windows">
           <Monitor size={27} aria-hidden="true" />
           <h2>No Windows</h2>
-          <p className={styles.fileInfo}>EXE · versão 2.6.2 · 176 MB<br />Windows 10/11 · 64 bits</p>
-          <a className={styles.download} href="https://github.com/pedrowenz-a17y/almox/releases/download/v2.6.2/Almox-ERP-2.6.2-Windows-x64-Setup.exe" download="Almox-ERP-2.6.2-Windows-x64-Setup.exe">
+          <p className={styles.fileInfo}>EXE · versão 2.6.3 · 176 MB<br />Windows 10/11 · 64 bits</p>
+          <a className={styles.download} href="https://github.com/pedrowenz-a17y/almox/releases/download/v2.6.3/Almox-ERP-2.6.3-Windows-x64-Setup.exe" download="Almox-ERP-2.6.3-Windows-x64-Setup.exe">
             <Download size={19} aria-hidden="true" /> Baixar para Windows
           </a>
           <ol>
             <li>Clique em <strong>Baixar para Windows</strong> e aguarde terminar.</li>
-            <li>Abra o arquivo <strong>Almox-ERP-2.6.2-Windows-x64-Setup.exe</strong> e siga as etapas do instalador.</li>
+            <li>Abra o arquivo <strong>Almox-ERP-2.6.3-Windows-x64-Setup.exe</strong> e siga as etapas do instalador.</li>
             <li>Abra o atalho <strong>Almox ERP</strong>. Em <strong>Endereço do ERP</strong>, use o endereço abaixo e clique em <strong>Conectar ao ERP</strong>.</li>
           </ol>
         </article>
