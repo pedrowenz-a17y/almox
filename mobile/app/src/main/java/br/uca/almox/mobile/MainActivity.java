@@ -79,7 +79,7 @@ public class MainActivity extends AppCompatActivity {
             return WindowInsetsCompat.CONSUMED;
         });
         LinearLayout toolbar = new LinearLayout(this); toolbar.setGravity(Gravity.CENTER_VERTICAL); toolbar.setPadding(dp(16), 0, dp(4), 0);
-        ImageView mark = new ImageView(this); mark.setImageResource(R.drawable.uca_icon); mark.setContentDescription("U.C.A.");
+        ImageView mark = new ImageView(this); mark.setImageResource(R.drawable.almox_icon); mark.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
         toolbar.addView(mark, new LinearLayout.LayoutParams(dp(34), dp(34)));
         TextView title = text("Almox ERP", 16, INK, true); title.setPadding(dp(10), 0, 0, 0);
         toolbar.addView(title, new LinearLayout.LayoutParams(0, dp(48), 1)); title.setGravity(Gravity.CENTER_VERTICAL);
@@ -124,7 +124,7 @@ public class MainActivity extends AppCompatActivity {
         ScrollView scroll = new ScrollView(this); scroll.setFillViewport(true);
         LinearLayout box = new LinearLayout(this); box.setOrientation(LinearLayout.VERTICAL); box.setPadding(dp(26), dp(30), dp(26), dp(28));
         scroll.addView(box); content.addView(scroll, new FrameLayout.LayoutParams(-1, -1));
-        ImageView logo = new ImageView(this); logo.setImageResource(R.drawable.uca_icon); logo.setContentDescription("U.C.A. Implementos Agrícolas");
+        ImageView logo = new ImageView(this); logo.setImageResource(R.drawable.almox_icon); logo.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
         box.addView(logo, new LinearLayout.LayoutParams(dp(86), dp(86)));
         TextView eyebrow = text("DO ALMOXARIFADO À PRODUÇÃO", 10, RED, true); eyebrow.setPadding(0, dp(24), 0, dp(12)); box.addView(eyebrow);
         box.addView(text("Seu almoxarifado,\naonde você for.", 31, INK, true));
