@@ -16,10 +16,10 @@ export default function Installation() {
   return (
     <main className={styles.page}>
       <header className={styles.header}>
-        <Link href="/login" aria-label="Almox ERP — entrar" className={styles.brand}>
+        <div className={styles.brand}>
           <Image src="/icon-192.png" width={48} height={48} alt="" />
           <span>Almox <strong>ERP</strong></span>
-        </Link>
+        </div>
         <div className={styles.headerActions}>
           <ThemeToggle compact />
           <Link href="/login" className={styles.enter}>Entrar <ArrowRight size={17} /></Link>
