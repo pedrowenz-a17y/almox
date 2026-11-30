@@ -8,7 +8,7 @@ import ConnectionAddress from "./connection-address";
 import styles from "./installation.module.css";
 
 export const metadata: Metadata = {
-  title: "Instalar Almox ERP · U.C.A.",
+  title: "Instalar Almox ERP",
   description: "Baixe o aplicativo Almox ERP para Android ou Windows e conecte à sua unidade.",
 };
 
@@ -17,7 +17,7 @@ export default function Installation() {
     <main className={styles.page}>
       <header className={styles.header}>
         <Link href="/login" aria-label="Almox ERP — entrar" className={styles.brand}>
-          <Image src="/brand/uca-oficial.png" width={105} height={68} alt="U.C.A. Implementos Agrícolas" />
+          <Image src="/icon-192.png" width={48} height={48} alt="" />
           <span>Almox <strong>ERP</strong></span>
         </Link>
         <div className={styles.headerActions}>
@@ -42,7 +42,7 @@ export default function Installation() {
           <ol>
             <li>Toque em <strong>Baixar para Android</strong> e aguarde terminar.</li>
             <li>Abra o arquivo <strong>Almox-ERP-Android-1.0.1.apk</strong> na pasta Downloads. O Android apresenta a confirmação de instalação.</li>
-            <li>Abra o <strong>Almox ERP</strong> e confira se o endereço preenchido é o mesmo exibido abaixo. Toque em <strong>Conectar à minha unidade</strong>.</li>
+            <li>Abra o <strong>Almox ERP</strong> e use o endereço exibido abaixo no campo <strong>Endereço do ERP</strong>. Toque em <strong>Conectar à minha unidade</strong>.</li>
           </ol>
         </article>
         <article className={styles.card} id="windows">
