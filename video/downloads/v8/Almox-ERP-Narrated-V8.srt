@@ -1,0 +1,89 @@
+1
+00:00:00,550 --> 00:00:02,260
+Almox ERP.
+
+2
+00:00:02,260 --> 00:00:05,020
+O almoxarifado da consulta à entrega.
+
+3
+00:00:06,220 --> 00:00:11,100
+Busque pelo nome ou pelo código e
+veja quanto há em cada localização.
+
+4
+00:00:13,300 --> 00:00:16,690
+No celular, você pode ler
+o QR Code da etiqueta.
+
+5
+00:00:16,870 --> 00:00:19,800
+A ficha mostra o saldo por localização.
+
+6
+00:00:21,180 --> 00:00:22,950
+Tem dúvida sobre etiquetas?
+
+7
+00:00:22,950 --> 00:00:25,660
+O assistente orienta você no modo local.
+
+8
+00:00:28,280 --> 00:00:29,720
+Sete correias em estoque.
+
+9
+00:00:29,720 --> 00:00:32,690
+Para chegar a vinte, faltam treze.
+
+10
+00:00:32,690 --> 00:00:34,570
+Não há compras em aberto.
+
+11
+00:00:35,320 --> 00:00:38,300
+No inventário, a equipe
+registra a contagem.
+
+12
+00:00:38,480 --> 00:00:41,570
+A aprovação cabe a
+outra pessoa autorizada.
+
+13
+00:00:43,240 --> 00:00:46,520
+Na entrega, o operador
+confere os dados da ordem.
+
+14
+00:00:46,700 --> 00:00:50,560
+Quem recebe dá o aceite e
+confirma na própria conta.
+
+15
+00:00:53,200 --> 00:00:58,550
+Quem está no turno continua responsável
+até a pessoa indicada aceitar e assumir.
+
+16
+00:00:59,220 --> 00:01:04,100
+Compare o arquivo CSV com os
+registros e revise as diferenças.
+
+17
+00:01:05,180 --> 00:01:09,330
+Na central de alertas, fica
+registrada a leitura de cada aviso.
+
+18
+00:01:10,250 --> 00:01:14,730
+Na visão gerencial, compare os
+indicadores das unidades autorizadas.
+
+19
+00:01:15,560 --> 00:01:17,380
+Almox ERP.
+
+20
+00:01:17,380 --> 00:01:18,510
+U.C.A.
